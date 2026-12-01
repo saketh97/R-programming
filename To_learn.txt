@@ -1,0 +1,15 @@
+TO learn
+
+|> basics
+data manipulation
+data cleaning
+statistics
+object oriented programming
+functions 
+Date, time and other complicated types
+probability
+ML in R (regression, classification, Clustering, dimensionalty reduction)
+Data privacy, anonymization and differential privacy
+web apps in R, shiny
+Git with R
+Docker with R
