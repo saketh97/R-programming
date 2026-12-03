@@ -10,6 +10,7 @@ functions
 Date, time and other complicated types
 ML in R (regression, classification, Clustering, dimensionalty reduction)
 Data privacy, anonymization and differential privacy
+API in R (httr)
 web apps in R, shiny
 |> Git with R
 Docker with R

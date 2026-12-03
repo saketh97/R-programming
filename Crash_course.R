@@ -288,3 +288,12 @@ flowers |> table() |> chisq.test()
 head(cars, 10)
 
 cars |> lm(dist ~ speed, data=_) |> summary()
+
+
+###################Reading and writing files ###################################
+library(readr)
+parks_and_rec_dataset <- read_csv("parks_and_rec_dataset.csv")
+View(parks_and_rec_dataset)
+
+
+
