@@ -3,7 +3,7 @@
 ##for shiny app
 
 ###Request flow, step by step
-![Request flow: Shiny on Posit Connect, Gravitee, Snowflake, MongoDB](Shinyapp/request-flow.png)
+(Shinyapp/shiny_connect_gravitee_snowflake_mongodb_flow.png)
 
 1. User opens the app. The browser hits the Connect URL over HTTPS. Connect authenticates the user (usually company SSO) and checks the app's access list. Connect then starts or reuses an R process for the Shiny session.
 2. Shiny reacts to input. The user clicks a button, which triggers a reactive such as eventReactive. Your server code builds an httr request.
