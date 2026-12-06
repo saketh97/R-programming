@@ -1,8 +1,8 @@
 # R-programming
 
-##for shiny app
+## for shiny app
 
-###Request flow, step by step
+### Request flow, step by step
 ![Request flow: Shiny on Posit Connect, Gravitee, Snowflake, MongoDB](Shinyapp/shiny_connect_gravitee_snowflake_mongodb_flow.png)
 
 
