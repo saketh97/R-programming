@@ -14,3 +14,9 @@
 6. Results are saved to MongoDB. On save, the app sends a POST to Gravitee, which routes to a service that writes to MongoDB.
 7. Team users read the results. They get them from MongoDB through their own route: another API on Gravitee, a BI tool, or another app, each with its own subscription and access control.
 
+Things that matter in this setup
+1. Two credentials: the user's identity (SSO, handled by Connect) and the app's identity (the Gravitee API key). Gravitee sees the app, not the individual user, unless you forward a user token or header. If auditing per user matters, plan for that.
+2. Secrets (API keys, DB credentials) live in Connect Vars or the backend services. Never put them in app.R.
+3. Network: Connect's server must be able to reach the Gravitee gateway. Gravitee must reach Snowflake and MongoDB. Firewalls and proxies are the usual failure points.
+4. Timeouts: Shiny sessions block on slow calls. Set timeout() in httr and use withProgress so users don't see a frozen app.
+5. Writes: make them idempotent (for example, a unique run ID), so a retry after a timeout doesn't create duplicate documents.
